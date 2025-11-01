@@ -40,7 +40,7 @@ async function sendMessage() {
     if (selectedFile) formData.append("file", selectedFile);
     if (message) formData.append("message", message);
 
-    const response = await fetch("http://localhost:8000/rag-chat", {
+    const response = await fetch("https://llm-api-app.onrender.com/rag-chat", {
       method: "POST",
       body: formData,
       headers: {
